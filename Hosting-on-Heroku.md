@@ -2,7 +2,6 @@ It is possible to host shipit on Heroku using a free tier setup.
 
 # Addons
 * Heroku Postgres :: Database
-* Memcached Cloud
 * Papertrail
 * Redis Cloud
 
