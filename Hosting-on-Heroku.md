@@ -40,3 +40,7 @@ To get the application running on Heroku for the first time, remember to:
 - Complete the above configuration before pushing up your code
 - `git push heroku master`
 - Enable the worker dyno
+
+# Gotchas
+
+- If you need to change your SSH keys, make sure to re-deploy the application since keys are set during the buildpack compile step.
