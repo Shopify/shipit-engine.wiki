@@ -33,3 +33,10 @@ heroku config:set SSH_KNOWN_HOSTS="github.com heroku.com"
 
 # Notes
 Managing a Heroku app while Shipit is deployed to Heroku is a little bit more complicated because you must use the platform-api since the toolbelt is not installed. By setting `HEROKU_API_KEY` you will be able to use that in the Shipit tasks to manage the stack.
+
+# First Run
+To get the application running on Heroku for the first time, remember to:
+
+- Complete the above configuration before pushing up your code
+- `git push heroku master`
+- Enable the worker dyno
