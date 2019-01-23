@@ -31,6 +31,8 @@ heroku config:set SSH_KEY_PUB="$(cat /path/to/id_rsa.pub)"
 heroku config:set SSH_KNOWN_HOSTS="github.com heroku.com"
 ```
 
+* the SSH keys used here should not required password, otherwise it will be prompted during a deployment. We suggest creating a dedicated SSH KEY only to be used by Ship it.
+
 # Notes
 Managing a Heroku app while Shipit is deployed to Heroku is a little bit more complicated because you must use the platform-api since the toolbelt is not installed. By setting `HEROKU_API_KEY` you will be able to use that in the Shipit tasks to manage the stack.
 
